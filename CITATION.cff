@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below, and cite Google's Willow paper and data (see README)."
+title: "Open hardware decoders for Google's Willow surface-code data"
+type: software
+authors:
+  - family-names: Patel
+    given-names: Shrey
+    affiliation: "University of Cambridge"
+version: "1.0.0"
+license: Apache-2.0
+repository-code: "https://github.com/Shrey17/willow-decoder"
+keywords:
+  - quantum error correction
+  - surface code
+  - decoder
+  - Verilog
+  - Tiny Tapeout
+  - FPGA
+references:
+  - type: article
+    title: "Quantum error correction below the surface code threshold"
+    authors:
+      - name: "Google Quantum AI and Collaborators"
+    journal: Nature
+    volume: 638
+    start: 920
+    end: 926
+    year: 2025
+    doi: 10.1038/s41586-024-08449-y
+  - type: data
+    title: "Data for \"Quantum error correction below the surface code threshold\""
+    authors:
+      - name: "Google Quantum AI"
+    doi: 10.5281/zenodo.13273331
+    license: CC-BY-4.0

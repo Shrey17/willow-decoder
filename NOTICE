@@ -1,0 +1,21 @@
+Open hardware decoders for Google's Willow surface-code data
+Copyright 2026 Shrey Patel
+
+Code and hardware descriptions are licensed under the Apache License, Version 2.0 (see LICENSE).
+Documentation (README.md, VERIFY.md) is licensed under the Creative Commons Attribution 4.0 International
+licence (see LICENSE-docs).
+
+Third-party work
+
+- Google's Willow recordings are not included in this repository. They are published by Google Quantum AI on
+  Zenodo (record 13273331, doi:10.5281/zenodo.13273331) under the Creative Commons Attribution 4.0 licence, and
+  are downloaded from there by common/fetch_willow.py. Paper: Google Quantum AI and Collaborators, "Quantum error
+  correction below the surface code threshold", Nature 638, 920-926 (2025), doi:10.1038/s41586-024-08449-y.
+  common/wdata.py reads Google's published file formats with its own code; no Google code is copied.
+- PyMatching (Oscar Higgott and Craig Gidney, Apache-2.0) and Stim (Craig Gidney, Apache-2.0) are used as
+  installed dependencies for the baseline decoders and Google's error models. They are not copied here.
+- NumPy and SciPy (BSD-3-Clause) are installed dependencies, not copied here.
+- d3/rtl/project.v follows the pin interface of the Tiny Tapeout Verilog template
+  (https://github.com/TinyTapeout/ttihp-verilog-template, Apache-2.0, Tiny Tapeout).
+
+No affiliation with Google, Tiny Tapeout or the authors of PyMatching or Stim is implied.

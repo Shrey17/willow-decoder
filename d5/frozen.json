@@ -1,0 +1,11 @@
+{"frozen_at": "13 Dec 2026 13:30 (shell clock), before any odd shot was decoded by any method in this folder",
+ "chosen_on": "even shots 0..2,999 of the 30- and 50-cycle runs, all 4 d=5 patches, X and Z (48,000 shots): results/tune_t1.json, results/tune_t2.json",
+ "primary": "F",
+ "cfgs": {
+  "F":   [8, 4, 8, -6, 24, 1, 0.25],
+  "F16": [8, 4, 8, -6, 16, 1, 0.25],
+  "C8":  [10, 5, 8, -6, 24, 1, 0.25]
+ },
+ "fields": "W, C, H (hop limit), -band (banded exact DP width), KMAX (events with their own wave), P (unused in decisions), weight step",
+ "weights": "d20 frozen one-iteration rule: sum-product, message scale 0.8, other-basis messages only (beta 0), float output rounded to multiples of the step, clipped to 1..63"
+}

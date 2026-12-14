@@ -1,0 +1,6 @@
+{"frozen_at": "13 Dec 2026, before any odd (held-out) shot was decoded by any method in this folder",
+ "chosen_on": "even shots of the 30- and 50-cycle runs, first 6,000 per run, 18 circuits (216,000 shots); logs results/tune_lut_d3.log, tune_lut_d3_r2.log, explore_capmax.log, explore_ml.log",
+ "tuning_errors": 48369, "tuning_baselines": {"google_correlated": 48516, "pymatching_correlated": 50715, "g08_r1_final_order": 49102, "libra": 46661},
+ "R": {"alpha": 0.85, "scale": 7.0, "hs": 1.5, "capmax": 63, "wmin": 0.05, "wmax": 25.0, "c_time": 1.0, "c_space": 1.0, "c_diag": 1.0, "c_bnd": 1.0},
+ "table_source": "Google's stored correlated-matching DEM (rl-optimized prior), 30-cycle run, bulk base layer 15, one table set per patch and basis for every run length",
+ "matcher": "g08 trellis C model (src/trellis.c), 12-bit modular costs, closing order = trellis.program default (fewest state pairs), weight mode 1"}

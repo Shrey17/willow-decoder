@@ -1,0 +1,22 @@
+# Downloaded data (Google's Willow recordings; fetch with common/fetch_willow.py)
+data/
+# Build outputs and results written by the scripts
+build/
+d3/build/
+d5/build/
+d3/results/
+d5/results/
+# Python and editor junk
+.venv/
+__pycache__/
+*.pyc
+*.so
+*.dylib
+.DS_Store
+.idea/
+.vscode/
+*.vcd
+*.fst
+# Regenerated Verilog written next to the shipped copies (compare with d5/rtl/q14f_decoder/ and d5/rtl/q15b_board/)
+d5/rtl/dec_*.v
+d5/rtl/bench2_*.v

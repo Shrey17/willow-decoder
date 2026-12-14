@@ -1,0 +1,5 @@
+# Tested versions (December 2026). pymatching 2.4 and stim are needed for the baselines and Google's error models.
+numpy==2.2.6
+scipy==1.18.1
+stim==1.16.0
+pymatching==2.4.0
