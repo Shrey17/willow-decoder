@@ -197,8 +197,7 @@ the logic is identical to `d3/rtl/`.
 
 ## How this was made
 
-I directed AI coding agents (Anthropic's Claude) on one Mac Studio over a few days in December 2026. The agents wrote the
-models, the Verilog generators and the test benches; I did not write the Verilog by hand. Every positive result was then
+I built this by directing AI coding agents; I did not write the Verilog by hand. Every positive result was then
 re-checked from scratch by a separate agent that had not seen the first one's reasoning: re-decoding from source, a second
 simulator (Yosys CXXRTL or Icarus) with its own test bench and its own reader of Google's files, re-running place and route,
 and negative controls (one changed table entry must cause mismatches). Where a re-check narrowed a claim, this README uses
