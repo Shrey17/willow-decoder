@@ -40,6 +40,12 @@ on identical shots: (shots only this decoder gets wrong − shots only the other
 
 Both tables are the exact output of `d3/score.py` and `d5/score.py` in this repository (see `VERIFY.md`).
 
+![Errors per cycle at distance 5: this decoder, Google's decoders and open-source decoders](rivals/chart.png)
+
+*Errors per cycle on Google's public Willow data at distance 5: our FPGA board design, checked in simulation, is level with Google's own correlated matching decoder and ahead of the standard open-source tool; Google's offline ensembles and neural decoder make fewer errors.*
+
+The chart's data and the scripts for every same-shot point are in `rivals/`.
+
 **Hardware status**
 
 | | Distance 3 | Distance 5 |
@@ -66,6 +72,12 @@ are inside the held-out set. Without the 13-cycle runs the distance-3 result is 
 scripted here).
 Settings were chosen on even-numbered shots of the 30- and 50-cycle runs only and frozen (`d3/frozen.json`, `d5/frozen.json`)
 before any odd-numbered shot was decoded.
+
+### Second device
+
+Tested in software on a second quantum computer's public data (a distance-3 surface code run by a group in Shenzhen; data by X. Sun, Zenodo record 19908642, CC BY 4.0), the same decoder design, with its settings unchanged from Willow, made 4.6% fewer logical errors per cycle than PyMatching's correlated matching on 400,000 held-out shots (7.65% against 8.02%) and was level with the group's own FPGA neural-network decoder, which was trained on that machine.
+
+To reproduce it, run `second_device/run.sh`: it downloads one 148 MB archive from Zenodo record 19908642 and prints the table in about 6 minutes on a desktop (5.5 minutes on 5 processes, Apple M5 Ultra), plus the download; it needs `bsdtar` (built into macOS) and a C compiler.
 
 ## How the decoders work
 
@@ -182,6 +194,8 @@ d5/src/                  C model hwm2.c, weights model.py and bp.c, stimulus wri
 d5/maps/                 edge maps the stimulus writer needs
 d5/tb/tb_bench2.cpp      Verilator test bench that streams shots through the board design's UART
 d5/frozen.json, score.py, verify_rtl.py
+rivals/                  same-shot comparison with rival decoders at distance 5: chart, rivals.csv, scorer
+second_device/           the distance-3 decoder scored on the Shenzhen group's public data (Zenodo 19908642)
 ```
 
 Labels such as `q14f`, `q15b`, `q13`, `g08` and `tb_q10` in file names, module names, environment variables and code
@@ -221,6 +235,8 @@ This repository: see `CITATION.cff`. The data and the baseline decoders:
   (2025), doi:10.1038/s41586-024-08449-y.
 - Google Quantum AI, data for the above, Zenodo record 13273331, doi:10.5281/zenodo.13273331 (CC BY 4.0).
 - O. Higgott and C. Gidney, PyMatching (version 2.4.0), https://github.com/oscarhiggott/PyMatching.
+- X. Sun, data for Yang, Sun et al., arXiv:2605.04892, Zenodo record 19908642, doi:10.5281/zenodo.19908642 (CC BY 4.0),
+  used by `second_device/` and downloaded by its script.
 - C. Gidney, "Stim: a fast stabilizer circuit simulator", *Quantum* 5, 497 (2021), doi:10.22331/q-2021-07-06-497.
 
 No affiliation with Google is implied.

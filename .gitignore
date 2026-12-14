@@ -20,3 +20,6 @@ __pycache__/
 # Regenerated Verilog written next to the shipped copies (compare with d5/rtl/q14f_decoder/ and d5/rtl/q15b_board/)
 d5/rtl/dec_*.v
 d5/rtl/bench2_*.v
+second_device/data/
+second_device/results/
+rivals/results/preds/
